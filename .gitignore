@@ -5,7 +5,7 @@
 
 # Node / frontend
 node_modules/
-ui/dist/
+# ui/dist IS the shipped frontend (no build step) — commit it
 ui/node_modules/
 
 # Tauri

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nova Browser</title>
+<link rel="stylesheet" href="chrome.css">
+</head>
+<body>
+<div id="app">
+  <header id="tabstrip">
+    <div id="tabs" role="tablist"></div>
+    <button id="newtab-btn" class="strip-btn" title="New Tab (Ctrl+T)">+</button>
+    <span class="shield-dot" id="shield-dot" title="Shield: protected"></span>
+  </header>
+  <nav id="navbar">
+    <button class="nav-btn" id="back-btn" title="Back (Alt+Left)">‹</button>
+    <button class="nav-btn" id="fwd-btn" title="Forward (Alt+Right)">›</button>
+    <button class="nav-btn" id="reload-btn" title="Reload (Ctrl+R)">⟳</button>
+    <div id="omnibox" class="omnibox">
+      <span id="site-indicator" class="site-indicator">🔒</span>
+      <input id="omnibox-input" type="text" spellcheck="false"
+             placeholder="Search or enter address" autocomplete="off">
+      <div id="suggest-pop" class="suggest-pop" hidden></div>
+    </div>
+    <button class="nav-btn" id="star-btn" title="Bookmark (Ctrl+D)">☆</button>
+    <button class="nav-btn" id="shield-btn" title="Threat Monitor">🛡</button>
+    <button class="nav-btn" id="menu-btn" title="Menu">☰</button>
+  </nav>
+  <main id="content">
+    <section id="page-newtab" class="page"></section>
+    <section id="page-blocked" class="page" hidden></section>
+    <section id="page-settings" class="page" hidden></section>
+    <section id="page-history" class="page" hidden></section>
+    <section id="page-bookmarks" class="page" hidden></section>
+    <section id="page-downloads" class="page" hidden></section>
+    <section id="page-monitor" class="page" hidden></section>
+    <section id="page-vault" class="page" hidden></section>
+    <div id="webviews"></div>
+  </main>
+  <footer id="statusbar">
+    <span id="status-text"></span>
+    <span id="dl-progress" hidden></span>
+  </footer>
+  <div id="menu-pop" class="menu-pop" hidden>
+    <button data-page="newtab">New Tab Page</button>
+    <button data-page="history">History</button>
+    <button data-page="bookmarks">Bookmarks</button>
+    <button data-page="downloads">Downloads</button>
+    <button data-page="vault">Password Vault</button>
+    <button data-page="monitor">Threat Monitor</button>
+    <hr>
+    <button data-page="settings">Settings</button>
+    <button id="update-check-btn">Check for Updates…</button>
+  </div>
+</div>
+<script src="chrome.js"></script>
+</body>
+</html>
