@@ -1,0 +1,3 @@
+# Keep builds lean in constrained environments.
+[build]
+incremental = false

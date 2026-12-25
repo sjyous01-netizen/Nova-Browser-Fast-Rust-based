@@ -1,0 +1,45 @@
+# Rust
+/target
+**/*.rs.bk
+*.pdb
+
+# Node / frontend
+node_modules/
+ui/dist/
+ui/node_modules/
+
+# Tauri
+crates/nova/gen/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Runtime artifacts (created at runtime, not shipped)
+*.log
+logs/
+crash-dumps/
+quarantine/
+
+# Bundlers output
+*.app
+*.dmg
+*.exe
+*.msi
+*.AppImage
+*.deb
+*.rpm
+*.snap
+*.flatpak
+bundle/
+
+# Secrets — never commit API keys
+.env
+*.key
+*.pem
+core

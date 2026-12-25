@@ -1,0 +1,44 @@
+[
+ {
+  "name": "Yonhap",
+  "url": "https://www.yonhapnewstv.co.kr/feed/",
+  "country": "KR",
+  "category": "top"
+ },
+ {
+  "name": "ITNews",
+  "url": "https://www.itnews.co.kr/rss/S1N1.xml",
+  "country": "KR",
+  "category": "tech"
+ },
+ {
+  "name": "MK",
+  "url": "https://www.mk.co.kr/rss/30100041/",
+  "country": "KR",
+  "category": "business"
+ },
+ {
+  "name": "NAVER Sports",
+  "url": "https://sports.news.naver.com/rss",
+  "country": "KR",
+  "category": "sports"
+ },
+ {
+  "name": "Dispatch",
+  "url": "https://www.dispatch.co.kr/rss",
+  "country": "KR",
+  "category": "entertainment"
+ },
+ {
+  "name": "DongA Science",
+  "url": "https://www.dongascience.com/rss/allArticle.xml",
+  "country": "KR",
+  "category": "science"
+ },
+ {
+  "name": "Health Chosun",
+  "url": "https://health.chosun.com/rss.xml",
+  "country": "KR",
+  "category": "health"
+ }
+]

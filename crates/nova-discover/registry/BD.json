@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Daily Star",
+  "url": "https://www.thedailystar.net/rss.xml",
+  "country": "BD",
+  "category": "top"
+ },
+ {
+  "name": "Prothom Alo",
+  "url": "https://en.prothomalo.com/feed/",
+  "country": "BD",
+  "category": "top"
+ },
+ {
+  "name": "Daily Star Tech",
+  "url": "https://www.thedailystar.net/tech-startup/rss.xml",
+  "country": "BD",
+  "category": "tech"
+ },
+ {
+  "name": "Daily Star Business",
+  "url": "https://www.thedailystar.net/business/rss.xml",
+  "country": "BD",
+  "category": "business"
+ },
+ {
+  "name": "Daily Star Sports",
+  "url": "https://www.thedailystar.net/sports/rss.xml",
+  "country": "BD",
+  "category": "sports"
+ },
+ {
+  "name": "Daily Star Entertainment",
+  "url": "https://www.thedailystar.net/entertainment/rss.xml",
+  "country": "BD",
+  "category": "entertainment"
+ },
+ {
+  "name": "Daily Star Sci-Tech",
+  "url": "https://www.thedailystar.net/tech-startup/rss.xml",
+  "country": "BD",
+  "category": "science"
+ },
+ {
+  "name": "Daily Star Health",
+  "url": "https://www.thedailystar.net/health/rss.xml",
+  "country": "BD",
+  "category": "health"
+ }
+]

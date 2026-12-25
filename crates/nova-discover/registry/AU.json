@@ -1,0 +1,50 @@
+[
+ {
+  "name": "ABC News",
+  "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+  "country": "AU",
+  "category": "top"
+ },
+ {
+  "name": "9News",
+  "url": "https://www.9news.com.au/rss",
+  "country": "AU",
+  "category": "top"
+ },
+ {
+  "name": "ITNews AU",
+  "url": "https://www.itnews.com.au/rss",
+  "country": "AU",
+  "category": "tech"
+ },
+ {
+  "name": "AFR",
+  "url": "https://www.afr.com/rss/newsletter",
+  "country": "AU",
+  "category": "business"
+ },
+ {
+  "name": "ABC Sport",
+  "url": "https://www.abc.net.au/news/feed/4510/rss.xml",
+  "country": "AU",
+  "category": "sports"
+ },
+ {
+  "name": "ABC Arts",
+  "url": "https://www.abc.net.au/news/feed/51100/rss.xml",
+  "country": "AU",
+  "category": "entertainment"
+ },
+ {
+  "name": "ABC Science",
+  "url": "https://www.abc.net.au/news/feed/51520/rss.xml",
+  "country": "AU",
+  "category": "science"
+ },
+ {
+  "name": "ABC Health",
+  "url": "https://www.abc.net.au/news/feed/4520/rss.xml",
+  "country": "AU",
+  "category": "health"
+ }
+]

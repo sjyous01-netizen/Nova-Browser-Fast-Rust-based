@@ -1,0 +1,21 @@
+[package]
+name = "nova-tabs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Nova Browser tab lifecycle, hibernation, crash recovery"
+
+[dependencies]
+nova-core = { workspace = true }
+nova-storage = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+parking_lot = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

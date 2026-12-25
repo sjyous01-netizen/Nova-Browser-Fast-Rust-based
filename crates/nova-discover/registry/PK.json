@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Dawn",
+  "url": "https://www.dawn.com/feeds/home",
+  "country": "PK",
+  "category": "top"
+ },
+ {
+  "name": "The News",
+  "url": "https://www.thenews.com.pk/rss/1/1",
+  "country": "PK",
+  "category": "top"
+ },
+ {
+  "name": "TechJuice",
+  "url": "https://www.techjuice.pk/feed/",
+  "country": "PK",
+  "category": "tech"
+ },
+ {
+  "name": "Business Recorder",
+  "url": "https://www.brecorder.com/feeds/latest-news",
+  "country": "PK",
+  "category": "business"
+ },
+ {
+  "name": "Dawn Sports",
+  "url": "https://www.dawn.com/feeds/sport",
+  "country": "PK",
+  "category": "sports"
+ },
+ {
+  "name": "Dawn Images",
+  "url": "https://www.dawn.com/feeds/images",
+  "country": "PK",
+  "category": "entertainment"
+ },
+ {
+  "name": "Dawn Science",
+  "url": "https://www.dawn.com/feeds/science",
+  "country": "PK",
+  "category": "science"
+ },
+ {
+  "name": "Dawn Health",
+  "url": "https://www.dawn.com/feeds/health",
+  "country": "PK",
+  "category": "health"
+ }
+]

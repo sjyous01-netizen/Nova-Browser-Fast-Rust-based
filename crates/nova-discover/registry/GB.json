@@ -1,0 +1,68 @@
+[
+ {
+  "name": "BBC News",
+  "url": "https://feeds.bbci.co.uk/news/rss.xml",
+  "country": "GB",
+  "category": "top"
+ },
+ {
+  "name": "The Guardian",
+  "url": "https://www.theguardian.com/uk/rss",
+  "country": "GB",
+  "category": "top"
+ },
+ {
+  "name": "Sky News",
+  "url": "https://feeds.skynews.com/feeds/rss/home.xml",
+  "country": "GB",
+  "category": "top"
+ },
+ {
+  "name": "BBC Technology",
+  "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+  "country": "GB",
+  "category": "tech"
+ },
+ {
+  "name": "The Register",
+  "url": "https://www.theregister.com/headlines.atom",
+  "country": "GB",
+  "category": "tech"
+ },
+ {
+  "name": "BBC Business",
+  "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "country": "GB",
+  "category": "business"
+ },
+ {
+  "name": "FT",
+  "url": "https://www.ft.com/rss/home",
+  "country": "GB",
+  "category": "business"
+ },
+ {
+  "name": "BBC Sport",
+  "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+  "country": "GB",
+  "category": "sports"
+ },
+ {
+  "name": "BBC Entertainment",
+  "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+  "country": "GB",
+  "category": "entertainment"
+ },
+ {
+  "name": "BBC Science",
+  "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+  "country": "GB",
+  "category": "science"
+ },
+ {
+  "name": "NHS News",
+  "url": "https://www.nhs.uk/news/feed/",
+  "country": "GB",
+  "category": "health"
+ }
+]

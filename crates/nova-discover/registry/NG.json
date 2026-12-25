@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Punch",
+  "url": "https://punchng.com/feed/",
+  "country": "NG",
+  "category": "top"
+ },
+ {
+  "name": "Vanguard",
+  "url": "https://www.vanguardngr.com/feed/",
+  "country": "NG",
+  "category": "top"
+ },
+ {
+  "name": "TechCabal",
+  "url": "https://techcabal.com/feed/",
+  "country": "NG",
+  "category": "tech"
+ },
+ {
+  "name": "Nairametrics",
+  "url": "https://nairametrics.com/feed/",
+  "country": "NG",
+  "category": "business"
+ },
+ {
+  "name": "Punch Sports",
+  "url": "https://punchng.com/topics/sports/feed/",
+  "country": "NG",
+  "category": "sports"
+ },
+ {
+  "name": "Punch Entertainment",
+  "url": "https://punchng.com/topics/entertainment/feed/",
+  "country": "NG",
+  "category": "entertainment"
+ },
+ {
+  "name": "SciDev",
+  "url": "https://www.scidev.net/global/africa/feed/",
+  "country": "NG",
+  "category": "science"
+ },
+ {
+  "name": "Nigeria Health Watch",
+  "url": "https://nigeriahealthwatch.com/feed/",
+  "country": "NG",
+  "category": "health"
+ }
+]

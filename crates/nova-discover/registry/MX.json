@@ -1,0 +1,50 @@
+[
+ {
+  "name": "El Universal",
+  "url": "https://www.eluniversal.com.mx/rss/seccion/noticias.xml",
+  "country": "MX",
+  "category": "top"
+ },
+ {
+  "name": "Milenio",
+  "url": "https://www.milenio.com/rss",
+  "country": "MX",
+  "category": "top"
+ },
+ {
+  "name": "Xataka Mexico",
+  "url": "https://www.xataka.com.mx/rss.xml",
+  "country": "MX",
+  "category": "tech"
+ },
+ {
+  "name": "Expansión",
+  "url": "https://expansion.mx/rss",
+  "country": "MX",
+  "category": "business"
+ },
+ {
+  "name": "ESPN Mexico",
+  "url": "https://www.espn.com.mx/rss/news",
+  "country": "MX",
+  "category": "sports"
+ },
+ {
+  "name": "El Universal Espectáculos",
+  "url": "https://www.eluniversal.com.mx/rss/seccion/espectaculos.xml",
+  "country": "MX",
+  "category": "entertainment"
+ },
+ {
+  "name": "El Universal Ciencia",
+  "url": "https://www.eluniversal.com.mx/rss/seccion/ciencia.xml",
+  "country": "MX",
+  "category": "science"
+ },
+ {
+  "name": "El Universal Salud",
+  "url": "https://www.eluniversal.com.mx/rss/seccion/salud.xml",
+  "country": "MX",
+  "category": "health"
+ }
+]

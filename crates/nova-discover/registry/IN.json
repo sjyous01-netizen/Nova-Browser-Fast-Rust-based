@@ -1,0 +1,92 @@
+[
+ {
+  "name": "Times of India",
+  "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+  "country": "IN",
+  "category": "top"
+ },
+ {
+  "name": "Hindustan Times",
+  "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+  "country": "IN",
+  "category": "top"
+ },
+ {
+  "name": "NDTV",
+  "url": "https://feeds.feedburner.com/ndtvnews-india-news",
+  "country": "IN",
+  "category": "top"
+ },
+ {
+  "name": "India Today",
+  "url": "https://www.indiatoday.in/rss/1206578",
+  "country": "IN",
+  "category": "top"
+ },
+ {
+  "name": "Gadgets Now",
+  "url": "https://www.gadgetsnow.com/rssfeeds/tech-news.xml",
+  "country": "IN",
+  "category": "tech"
+ },
+ {
+  "name": "BGR India",
+  "url": "https://www.bgr.in/feed/",
+  "country": "IN",
+  "category": "tech"
+ },
+ {
+  "name": "Tech2",
+  "url": "https://www.firstpost.com/tech/rss/feed.xml",
+  "country": "IN",
+  "category": "tech"
+ },
+ {
+  "name": "Economic Times",
+  "url": "https://economictimes.indiatimes.com/rssfeeds/1947061501.cms",
+  "country": "IN",
+  "category": "business"
+ },
+ {
+  "name": "Moneycontrol",
+  "url": "https://www.moneycontrol.com/rss/marketreports.xml",
+  "country": "IN",
+  "category": "business"
+ },
+ {
+  "name": "Business Standard",
+  "url": "https://www.business-standard.com/rss/markets-106.rss",
+  "country": "IN",
+  "category": "business"
+ },
+ {
+  "name": "ESPNcricinfo",
+  "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
+  "country": "IN",
+  "category": "sports"
+ },
+ {
+  "name": "Sports Star",
+  "url": "https://www.sportstarlive.com/rss/feed.xml",
+  "country": "IN",
+  "category": "sports"
+ },
+ {
+  "name": "Filmfare",
+  "url": "https://www.filmfare.com/rss/feed.xml",
+  "country": "IN",
+  "category": "entertainment"
+ },
+ {
+  "name": "ISRO News via Google",
+  "url": "https://news.google.com/rss/search?q=ISRO+india&hl=en-IN&gl=IN&ceid=IN:en",
+  "country": "IN",
+  "category": "science"
+ },
+ {
+  "name": "Healthworld",
+  "url": "https://www.healthworld.com/rss/feed.xml",
+  "country": "IN",
+  "category": "health"
+ }
+]

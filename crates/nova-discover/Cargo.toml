@@ -1,0 +1,31 @@
+[package]
+name = "nova-discover"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Nova Browser Discover feed: geo detection, 7-category registry, aggregator, trending"
+
+[dependencies]
+nova-core = { workspace = true }
+nova-storage = { workspace = true }
+nova-shield = { workspace = true }
+tokio = { workspace = true }
+reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+chrono = { workspace = true }
+feed-rs = { workspace = true }
+include_dir = { workspace = true }
+strsim = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+url = { workspace = true }
+once_cell = { workspace = true }
+parking_lot = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

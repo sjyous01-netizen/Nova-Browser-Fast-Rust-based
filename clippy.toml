@@ -1,0 +1,8 @@
+# Block unwrap/expect in library code — enforced via cargo clippy in CI.
+# Test code is exempt (clippy.toml only affects the production crates).
+disallowed-methods = [
+    { path = "std::option::Option::unwrap", reason = "no unwrap in production paths" },
+    { path = "std::option::Option::expect", reason = "no expect in production paths" },
+    { path = "std::result::Result::unwrap", reason = "no unwrap in production paths" },
+    { path = "std::result::Result::expect", reason = "no expect in production paths" },
+]

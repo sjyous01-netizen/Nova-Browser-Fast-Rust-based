@@ -1,0 +1,62 @@
+[
+ {
+  "name": "Reuters World",
+  "url": "https://www.reutersagency.com/feed/?best-topics=political-general&post_type=best",
+  "country": "GLOBAL",
+  "category": "top"
+ },
+ {
+  "name": "BBC World",
+  "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "country": "GLOBAL",
+  "category": "top"
+ },
+ {
+  "name": "Hacker News",
+  "url": "https://hnrss.org/frontpage",
+  "country": "GLOBAL",
+  "category": "tech"
+ },
+ {
+  "name": "TechCrunch",
+  "url": "https://techcrunch.com/feed/",
+  "country": "GLOBAL",
+  "category": "tech"
+ },
+ {
+  "name": "Reuters Business",
+  "url": "https://www.reutersagency.com/feed/?best-topics=business-finance&post_type=best",
+  "country": "GLOBAL",
+  "category": "business"
+ },
+ {
+  "name": "Sky Sports",
+  "url": "https://www.skysports.com/rss/12040",
+  "country": "GLOBAL",
+  "category": "sports"
+ },
+ {
+  "name": "BBC Entertainment",
+  "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+  "country": "GLOBAL",
+  "category": "entertainment"
+ },
+ {
+  "name": "Science Daily",
+  "url": "https://www.sciencedaily.com/rss/top/science.xml",
+  "country": "GLOBAL",
+  "category": "science"
+ },
+ {
+  "name": "Phys.org",
+  "url": "https://phys.org/rss-feed/",
+  "country": "GLOBAL",
+  "category": "science"
+ },
+ {
+  "name": "WHO News",
+  "url": "https://www.who.int/rss-feeds/news-english.xml",
+  "country": "GLOBAL",
+  "category": "health"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Gulf News",
+  "url": "https://gulfnews.com/rss?generatorName=uae",
+  "country": "AE",
+  "category": "top"
+ },
+ {
+  "name": "Khaleej Times",
+  "url": "https://www.khaleejtimes.com/rss",
+  "country": "AE",
+  "category": "top"
+ },
+ {
+  "name": "Gulf Business Tech",
+  "url": "https://gulfbusiness.com/technology/feed/",
+  "country": "AE",
+  "category": "tech"
+ },
+ {
+  "name": "Arabian Business",
+  "url": "https://www.arabianbusiness.com/feed/",
+  "country": "AE",
+  "category": "business"
+ },
+ {
+  "name": "Sport360",
+  "url": "https://www.sport360.com/feed/",
+  "country": "AE",
+  "category": "sports"
+ },
+ {
+  "name": "What's On",
+  "url": "https://whatson.ae/feed/",
+  "country": "AE",
+  "category": "entertainment"
+ },
+ {
+  "name": "Gulf News Science",
+  "url": "https://gulfnews.com/rss?generatorName=science",
+  "country": "AE",
+  "category": "science"
+ },
+ {
+  "name": "Gulf News Health",
+  "url": "https://gulfnews.com/rss?generatorName=health",
+  "country": "AE",
+  "category": "health"
+ }
+]

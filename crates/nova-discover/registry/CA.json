@@ -1,0 +1,50 @@
+[
+ {
+  "name": "CBC News",
+  "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
+  "country": "CA",
+  "category": "top"
+ },
+ {
+  "name": "Global News",
+  "url": "https://globalnews.ca/feed/",
+  "country": "CA",
+  "category": "top"
+ },
+ {
+  "name": "CBC Tech",
+  "url": "https://www.cbc.ca/webfeed/rss/rss-technology",
+  "country": "CA",
+  "category": "tech"
+ },
+ {
+  "name": "BNN",
+  "url": "https://www.bnnbloomberg.ca/feed/",
+  "country": "CA",
+  "category": "business"
+ },
+ {
+  "name": "CBC Sports",
+  "url": "https://www.cbc.ca/webfeed/rss/rss-sports",
+  "country": "CA",
+  "category": "sports"
+ },
+ {
+  "name": "CBC Entertainment",
+  "url": "https://www.cbc.ca/webfeed/rss/rss-arts",
+  "country": "CA",
+  "category": "entertainment"
+ },
+ {
+  "name": "CBC Science",
+  "url": "https://www.cbc.ca/webfeed/rss/rss-science",
+  "country": "CA",
+  "category": "science"
+ },
+ {
+  "name": "CBC Health",
+  "url": "https://www.cbc.ca/webfeed/rss/rss-health",
+  "country": "CA",
+  "category": "health"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "name": "News24",
+  "url": "https://feeds.news24.com/articles/news24/TopStories/rss",
+  "country": "ZA",
+  "category": "top"
+ },
+ {
+  "name": "SABC",
+  "url": "https://www.sabcnews.com/sabcnews/topstoriesrss/",
+  "country": "ZA",
+  "category": "top"
+ },
+ {
+  "name": "TechCentral",
+  "url": "https://techcentral.co.za/feed/",
+  "country": "ZA",
+  "category": "tech"
+ },
+ {
+  "name": "BusinessTech",
+  "url": "https://businesstech.co.za/feed/",
+  "country": "ZA",
+  "category": "business"
+ },
+ {
+  "name": "News24 Sport",
+  "url": "https://feeds.news24.com/articles/news24/Sport/rss",
+  "country": "ZA",
+  "category": "sports"
+ },
+ {
+  "name": "Channel24",
+  "url": "https://feeds.news24.com/articles/channel24/TopStories/rss",
+  "country": "ZA",
+  "category": "entertainment"
+ },
+ {
+  "name": "SciBraai",
+  "url": "https://scibraai.co.za/feed/",
+  "country": "ZA",
+  "category": "science"
+ },
+ {
+  "name": "Health24",
+  "url": "https://www.health24.com/rss/feed",
+  "country": "ZA",
+  "category": "health"
+ }
+]

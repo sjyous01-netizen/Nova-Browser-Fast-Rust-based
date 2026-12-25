@@ -1,0 +1,56 @@
+[
+ {
+  "name": "G1",
+  "url": "https://g1.globo.com/rss/g1/",
+  "country": "BR",
+  "category": "top"
+ },
+ {
+  "name": "UOL",
+  "url": "https://rss.uol.com.br/feed/noticias.xml",
+  "country": "BR",
+  "category": "top"
+ },
+ {
+  "name": "Tecnoblog",
+  "url": "https://tecnoblog.net/feed/",
+  "country": "BR",
+  "category": "tech"
+ },
+ {
+  "name": "Canaltech",
+  "url": "https://canaltech.com.br/rss/",
+  "country": "BR",
+  "category": "tech"
+ },
+ {
+  "name": "Exame",
+  "url": "https://exame.com/feed/",
+  "country": "BR",
+  "category": "business"
+ },
+ {
+  "name": "Globo Esporte",
+  "url": "https://ge.globo.com/rss/ge/",
+  "country": "BR",
+  "category": "sports"
+ },
+ {
+  "name": "Omelete",
+  "url": "https://www.omelete.com.br/rss",
+  "country": "BR",
+  "category": "entertainment"
+ },
+ {
+  "name": "Galileu",
+  "url": "https://revistagalileu.globo.com/rss",
+  "country": "BR",
+  "category": "science"
+ },
+ {
+  "name": "VivaBem",
+  "url": "https://vivabem.globo.com/rss/",
+  "country": "BR",
+  "category": "health"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Detik",
+  "url": "https://rss.detik.com/index.php/detikcom",
+  "country": "ID",
+  "category": "top"
+ },
+ {
+  "name": "Kompas",
+  "url": "https://www.kompas.com/rss/nasional.xml",
+  "country": "ID",
+  "category": "top"
+ },
+ {
+  "name": "Detikinet",
+  "url": "https://rss.detik.com/index.php/detikinet",
+  "country": "ID",
+  "category": "tech"
+ },
+ {
+  "name": "Bisnis.com",
+  "url": "https://www.bisnis.com/rss",
+  "country": "ID",
+  "category": "business"
+ },
+ {
+  "name": "Bola Sport",
+  "url": "https://www.bolasport.com/rss",
+  "country": "ID",
+  "category": "sports"
+ },
+ {
+  "name": "Detikhot",
+  "url": "https://rss.detik.com/index.php/detikhot",
+  "country": "ID",
+  "category": "entertainment"
+ },
+ {
+  "name": "Detik Sains",
+  "url": "https://rss.detik.com/index.php/detiksains",
+  "country": "ID",
+  "category": "science"
+ },
+ {
+  "name": "Detik Health",
+  "url": "https://rss.detik.com/index.php/detikhealth",
+  "country": "ID",
+  "category": "health"
+ }
+]

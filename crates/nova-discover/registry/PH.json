@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Inquirer",
+  "url": "https://newsinfo.inquirer.net/feed",
+  "country": "PH",
+  "category": "top"
+ },
+ {
+  "name": "Rappler",
+  "url": "https://www.rappler.com/feed/",
+  "country": "PH",
+  "category": "top"
+ },
+ {
+  "name": "Rappler Tech",
+  "url": "https://www.rappler.com/rss/technology",
+  "country": "PH",
+  "category": "tech"
+ },
+ {
+  "name": "Inquirer Business",
+  "url": "https://business.inquirer.net/feed",
+  "country": "PH",
+  "category": "business"
+ },
+ {
+  "name": "Inquirer Sports",
+  "url": "https://sports.inquirer.net/feed",
+  "country": "PH",
+  "category": "sports"
+ },
+ {
+  "name": "Inquirer Entertainment",
+  "url": "https://entertainment.inquirer.net/feed",
+  "country": "PH",
+  "category": "entertainment"
+ },
+ {
+  "name": "Inquirer Science",
+  "url": "https://newsinfo.inquirer.net/category/science-and-environment/feed",
+  "country": "PH",
+  "category": "science"
+ },
+ {
+  "name": "Inquirer Health",
+  "url": "https://newsinfo.inquirer.net/category/health/feed",
+  "country": "PH",
+  "category": "health"
+ }
+]

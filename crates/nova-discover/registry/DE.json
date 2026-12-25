@@ -1,0 +1,56 @@
+[
+ {
+  "name": "DW",
+  "url": "https://rss.dw.com/rdf/rss-de-all",
+  "country": "DE",
+  "category": "top"
+ },
+ {
+  "name": "Tagesschau",
+  "url": "https://www.tagesschau.de/xml/rss2/",
+  "country": "DE",
+  "category": "top"
+ },
+ {
+  "name": "Heise",
+  "url": "https://www.heise.de/rss/heise-top-atom.xml",
+  "country": "DE",
+  "category": "tech"
+ },
+ {
+  "name": "Golem",
+  "url": "https://rss.golem.de/rss.php",
+  "country": "DE",
+  "category": "tech"
+ },
+ {
+  "name": "Handelsblatt",
+  "url": "https://www.handelsblatt.com/contentexport/feed/top-themen",
+  "country": "DE",
+  "category": "business"
+ },
+ {
+  "name": "Kicker",
+  "url": "https://newsfeed.kicker.de/news/aktuell",
+  "country": "DE",
+  "category": "sports"
+ },
+ {
+  "name": "Spiegel Kultur",
+  "url": "https://www.spiegel.de/kultur/index.rss",
+  "country": "DE",
+  "category": "entertainment"
+ },
+ {
+  "name": "Wissenschaft.de",
+  "url": "https://www.wissenschaft.de/rss/alles/",
+  "country": "DE",
+  "category": "science"
+ },
+ {
+  "name": "Apotheken Umschau",
+  "url": "https://www.apotheken-umschau.de/rss.xml",
+  "country": "DE",
+  "category": "health"
+ }
+]

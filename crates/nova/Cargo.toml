@@ -1,0 +1,30 @@
+[package]
+name = "nova"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Nova Browser — zero-tolerance anti-phishing desktop browser"
+default-run = "nova"
+
+[build-dependencies]
+tauri-build = { workspace = true }
+
+[dependencies]
+nova-core = { workspace = true }
+nova-ui = { workspace = true }
+nova-storage = { workspace = true }
+nova-tabs = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tauri = { workspace = true }
+tauri-plugin-updater = { workspace = true }
+tauri-plugin-process = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]

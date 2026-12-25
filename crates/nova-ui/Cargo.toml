@@ -1,0 +1,39 @@
+[package]
+name = "nova-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Nova Browser Tauri command layer and application state"
+
+[dependencies]
+nova-core = { workspace = true }
+nova-storage = { workspace = true }
+nova-shield = { workspace = true }
+nova-network = { workspace = true }
+nova-omnibox = { workspace = true }
+nova-tabs = { workspace = true }
+nova-fingerprint = { workspace = true }
+nova-vault = { workspace = true }
+nova-userscripts = { workspace = true }
+nova-discover = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+url = { workspace = true }
+parking_lot = { workspace = true }
+once_cell = { workspace = true }
+dirs = { workspace = true }
+hex = { workspace = true }
+rand = { workspace = true }
+reqwest = { workspace = true }
+tauri = { workspace = true }
+tauri-plugin-updater = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

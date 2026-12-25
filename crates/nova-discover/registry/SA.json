@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Arab News",
+  "url": "https://www.arabnews.com/rss.xml",
+  "country": "SA",
+  "category": "top"
+ },
+ {
+  "name": "Al Jazeera Arabic",
+  "url": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b1f3-1b2c1b8ac2b0",
+  "country": "SA",
+  "category": "top"
+ },
+ {
+  "name": "Arab News Tech",
+  "url": "https://www.arabnews.com/technology/rss.xml",
+  "country": "SA",
+  "category": "tech"
+ },
+ {
+  "name": "Argaam",
+  "url": "https://www.argaam.com/en/rss",
+  "country": "SA",
+  "category": "business"
+ },
+ {
+  "name": "SSC",
+  "url": "https://www.ssc-ksa.com/rss",
+  "country": "SA",
+  "category": "sports"
+ },
+ {
+  "name": "Arab News Culture",
+  "url": "https://www.arabnews.com/culture/rss.xml",
+  "country": "SA",
+  "category": "entertainment"
+ },
+ {
+  "name": "Arab News Science",
+  "url": "https://www.arabnews.com/science/rss.xml",
+  "country": "SA",
+  "category": "science"
+ },
+ {
+  "name": "Arab News Health",
+  "url": "https://www.arabnews.com/health/rss.xml",
+  "country": "SA",
+  "category": "health"
+ }
+]

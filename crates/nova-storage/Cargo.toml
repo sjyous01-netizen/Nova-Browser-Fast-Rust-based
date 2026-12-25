@@ -1,0 +1,23 @@
+[package]
+name = "nova-storage"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "Nova Browser SQLite storage: history, bookmarks, downloads, sessions, threat log, verdict cache, feed"
+
+[dependencies]
+nova-core = { workspace = true }
+rusqlite = { workspace = true }
+refinery = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+chrono = { workspace = true }
+parking_lot = { workspace = true }
+once_cell = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

@@ -1,0 +1,50 @@
+[
+ {
+  "name": "RIA",
+  "url": "https://ria.ru/export/rss2/archive/index.xml",
+  "country": "RU",
+  "category": "top"
+ },
+ {
+  "name": "TASS",
+  "url": "https://tass.com/rss/v2.xml",
+  "country": "RU",
+  "category": "top"
+ },
+ {
+  "name": "3DNews",
+  "url": "https://3dnews.ru/rss",
+  "country": "RU",
+  "category": "tech"
+ },
+ {
+  "name": "RBK",
+  "url": "https://www.rbc.ru/rss/news",
+  "country": "RU",
+  "category": "business"
+ },
+ {
+  "name": "Championat",
+  "url": "https://www.championat.com/rss/news",
+  "country": "RU",
+  "category": "sports"
+ },
+ {
+  "name": "Kinoafisha",
+  "url": "https://www.kinoafisha.info/rss",
+  "country": "RU",
+  "category": "entertainment"
+ },
+ {
+  "name": "N+1",
+  "url": "https://nplus1.ru/rss",
+  "country": "RU",
+  "category": "science"
+ },
+ {
+  "name": "RIA Health",
+  "url": "https://ria.ru/export/rss2/health/index.xml",
+  "country": "RU",
+  "category": "health"
+ }
+]

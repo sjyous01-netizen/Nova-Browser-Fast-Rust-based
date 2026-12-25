@@ -1,0 +1,56 @@
+[
+ {
+  "name": "France24",
+  "url": "https://www.france24.com/fr/rss",
+  "country": "FR",
+  "category": "top"
+ },
+ {
+  "name": "Le Monde",
+  "url": "https://www.lemonde.fr/rss/une.xml",
+  "country": "FR",
+  "category": "top"
+ },
+ {
+  "name": "01net",
+  "url": "https://www.01net.com/actualites/feed/",
+  "country": "FR",
+  "category": "tech"
+ },
+ {
+  "name": "Journal du Net",
+  "url": "https://www.journaldunet.com/rss/",
+  "country": "FR",
+  "category": "tech"
+ },
+ {
+  "name": "Les Echos",
+  "url": "https://services.lesechos.fr/rss/les-echos-economie.xml",
+  "country": "FR",
+  "category": "business"
+ },
+ {
+  "name": "L'Équipe",
+  "url": "https://www.lequipe.fr/rss/actu_actualites.xml",
+  "country": "FR",
+  "category": "sports"
+ },
+ {
+  "name": "Première",
+  "url": "https://www.premiere.fr/rss",
+  "country": "FR",
+  "category": "entertainment"
+ },
+ {
+  "name": "CNRS",
+  "url": "https://lejournal.cnrs.fr/rss",
+  "country": "FR",
+  "category": "science"
+ },
+ {
+  "name": "Doctissimo",
+  "url": "https://www.doctissimo.fr/rss.xml",
+  "country": "FR",
+  "category": "health"
+ }
+]

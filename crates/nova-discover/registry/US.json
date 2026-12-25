@@ -1,0 +1,98 @@
+[
+ {
+  "name": "NPR News",
+  "url": "https://feeds.npr.org/1001/rss.xml",
+  "country": "US",
+  "category": "top"
+ },
+ {
+  "name": "PBS NewsHour",
+  "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+  "country": "US",
+  "category": "top"
+ },
+ {
+  "name": "ABC News",
+  "url": "https://abcnews.go.com/abcnews/topstories",
+  "country": "US",
+  "category": "top"
+ },
+ {
+  "name": "TechCrunch",
+  "url": "https://techcrunch.com/feed/",
+  "country": "US",
+  "category": "tech"
+ },
+ {
+  "name": "The Verge",
+  "url": "https://www.theverge.com/rss/index.xml",
+  "country": "US",
+  "category": "tech"
+ },
+ {
+  "name": "Ars Technica",
+  "url": "https://feeds.arstechnica.com/arstechnica/index",
+  "country": "US",
+  "category": "tech"
+ },
+ {
+  "name": "Wired",
+  "url": "https://www.wired.com/feed/rss",
+  "country": "US",
+  "category": "tech"
+ },
+ {
+  "name": "CNBC",
+  "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+  "country": "US",
+  "category": "business"
+ },
+ {
+  "name": "Bloomberg",
+  "url": "https://feeds.bloomberg.com/markets/news.rss",
+  "country": "US",
+  "category": "business"
+ },
+ {
+  "name": "ESPN",
+  "url": "https://www.espn.com/espn/rss/news",
+  "country": "US",
+  "category": "sports"
+ },
+ {
+  "name": "Variety",
+  "url": "https://variety.com/feed/",
+  "country": "US",
+  "category": "entertainment"
+ },
+ {
+  "name": "Hollywood Reporter",
+  "url": "https://www.hollywoodreporter.com/feed/",
+  "country": "US",
+  "category": "entertainment"
+ },
+ {
+  "name": "Science Daily",
+  "url": "https://www.sciencedaily.com/rss/top/science.xml",
+  "country": "US",
+  "category": "science"
+ },
+ {
+  "name": "NASA",
+  "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+  "country": "US",
+  "category": "science"
+ },
+ {
+  "name": "NIH News",
+  "url": "https://newsinhealth.nih.gov/feed",
+  "country": "US",
+  "category": "health"
+ },
+ {
+  "name": "Healthline",
+  "url": "https://www.healthline.com/rss",
+  "country": "US",
+  "category": "health"
+ }
+]

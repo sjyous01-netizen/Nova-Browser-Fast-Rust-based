@@ -1,0 +1,50 @@
+[
+ {
+  "name": "NHK",
+  "url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+  "country": "JP",
+  "category": "top"
+ },
+ {
+  "name": "Asahi",
+  "url": "https://www.asahi.com/rss/national/rss.xml",
+  "country": "JP",
+  "category": "top"
+ },
+ {
+  "name": "ITmedia",
+  "url": "https://rss.itmedia.co.jp/rss/2.0/itmedia_all.xml",
+  "country": "JP",
+  "category": "tech"
+ },
+ {
+  "name": "Nikkei",
+  "url": "https://www.nikkei.com/rss/nikkei/rss.xml",
+  "country": "JP",
+  "category": "business"
+ },
+ {
+  "name": "NHK Sports",
+  "url": "https://www3.nhk.or.jp/rss/news/cat6.xml",
+  "country": "JP",
+  "category": "sports"
+ },
+ {
+  "name": "Natalie",
+  "url": "https://natalie.mu/feed/news",
+  "country": "JP",
+  "category": "entertainment"
+ },
+ {
+  "name": "Science Portal",
+  "url": "https://www.jst.go.jp/pr/rss/top.rdf",
+  "country": "JP",
+  "category": "science"
+ },
+ {
+  "name": "NHK Health",
+  "url": "https://www3.nhk.or.jp/rss/news/cat4.xml",
+  "country": "JP",
+  "category": "health"
+ }
+]
