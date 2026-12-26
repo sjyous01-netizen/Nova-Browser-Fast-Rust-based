@@ -14,11 +14,16 @@ jobs:
   release:
     needs: test
     if: startsWith(github.ref, 'refs/tags/')
-    strategy: { matrix: { os: [windows-latest, ubuntu-latest, macos-latest] } }
+    strategy:
+      matrix: { os: [windows-latest, ubuntu-latest, macos-latest] }
+      fail-fast: false
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
+      - name: Install Linux system deps (Tauri needs glib/gtk/webkit)
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libgtk-3-dev libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev
       - run: cargo install tauri-cli --version "^2"
       - run: cargo tauri build
       - uses: softprops/action-gh-release@v2
