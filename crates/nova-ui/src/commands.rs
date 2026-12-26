@@ -11,7 +11,9 @@
 
 #![allow(clippy::disallowed_methods)]
 
-use crate::app::AppState;
+// main.rs registers the state as `Arc<AppState>`, and Tauri looks state up by
+// exact type, so every command must ask for that same type.
+type AppState = std::sync::Arc<crate::app::AppState>;
 use crate::events;
 use crate::navigation;
 use tauri::AppHandle;
