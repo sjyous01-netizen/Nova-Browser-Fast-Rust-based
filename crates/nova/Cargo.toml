@@ -17,6 +17,8 @@ nova-ui = { workspace = true }
 nova-storage = { workspace = true }
 nova-tabs = { workspace = true }
 tracing-subscriber = { workspace = true }
+chrono = { workspace = true }
+rfd = { workspace = true }
 anyhow = { workspace = true }
 tracing = { workspace = true }
 tauri = { workspace = true }
