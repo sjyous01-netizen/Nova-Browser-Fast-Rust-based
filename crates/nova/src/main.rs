@@ -30,6 +30,12 @@ fn main() {
         .with_writer(std::io::stderr)
         .init();
 
+    // Background tasks use `tokio::spawn`, which panics ("there is no
+    // reactor running") unless this thread is inside a Tokio runtime.
+    // Enter Tauri's runtime for the whole life of the app.
+    let runtime = tauri::async_runtime::handle();
+    let _runtime_guard = runtime.inner().enter();
+
     // ---- 2. Config + storage ----
     let config_path = nova_core::config::config_dir().join("nova.toml");
     let config = match nova_core::config::ConfigHandle::load_or_create(config_path) {
